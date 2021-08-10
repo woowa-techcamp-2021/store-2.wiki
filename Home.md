@@ -9,9 +9,11 @@
 
 ## RULE
 
-- [팀 그라운드 룰](./RULE.-Team)
-- [깃 규칙](./RULE.-Git)
-- [프로젝트 기술](./RULE.-Tech)
+- [팀 그라운드 룰](RULE.-Team)
+- [프로젝트 기술](RULE.-Tech)
+- [코드 컨벤션](RULE.-Code)
+- [깃 규칙](RULE.-Git)
+
 
 ## 프로젝트 문서
 
