@@ -1,7 +1,3 @@
-## TypeScript
-
-// 나중에,,
-
 ## Lint
 
 - ESLint : airbnb
