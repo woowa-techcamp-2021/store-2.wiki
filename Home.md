@@ -20,6 +20,10 @@
 
 - [우리의 애자일 프로세스는](WHY.-Agile)
 
+### 기술 문서
+
+- [ER Diagram](DOCS.-ERD)
+
 ## 스크럼 & 회고
 
 ### week 1
