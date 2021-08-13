@@ -22,7 +22,9 @@
 
 ## 기획
 
-- [배민문구사 Figma 바로가기](https://www.figma.com/file/MaID4DQs5auLz22DporlgL/%EB%B0%B0%EB%AF%BC-%EB%AC%B8%EB%B0%A9%EA%B5%AC?node-id=0%3A1)
+### ▶️ [배민문구사 Figma 바로가기](https://www.figma.com/file/MaID4DQs5auLz22DporlgL/%EB%B0%B0%EB%AF%BC-%EB%AC%B8%EB%B0%A9%EA%B5%AC?node-id=0%3A1)
+
+<img src="https://user-images.githubusercontent.com/22045163/129304750-05b5cd74-12f0-4469-b20c-c4d4a19af326.png" alt="figma" width="40%" />
 
 ## 프로젝트 문서
 
