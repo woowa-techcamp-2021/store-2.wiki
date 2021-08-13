@@ -16,7 +16,7 @@
 
 ## 기획
 
-- [배민문구사 Figma](https://www.figma.com/file/MaID4DQs5auLz22DporlgL/%EB%B0%B0%EB%AF%BC-%EB%AC%B8%EB%B0%A9%EA%B5%AC?node-id=0%3A1)
+- [배민문구사 Figma 바로가기](https://www.figma.com/file/MaID4DQs5auLz22DporlgL/%EB%B0%B0%EB%AF%BC-%EB%AC%B8%EB%B0%A9%EA%B5%AC?node-id=0%3A1)
 
 ## 프로젝트 문서
 
