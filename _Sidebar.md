@@ -1,6 +1,6 @@
 ### 🏠 [Home](https://github.com/woowa-techcamp-2021/store-2/wiki)
 
-### 🪜 [프로젝트 진행 상황](https://github.com/woowa-techcamp-2021/store-2/projects/1)
+### 🪜 [프로젝트 Kanban Board](https://github.com/woowa-techcamp-2021/store-2/projects/1)
 
 ### 🚦 우리 팀의 규칙
 
@@ -16,3 +16,7 @@
 ### 🧩 기술 문서
 
 - [ER 다이어그램](DOCS.-ERD)
+
+### 🍺 데모
+
+- [1주차: 첫번째 데모](DEMO.-첫번째-데모)
