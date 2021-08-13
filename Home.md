@@ -14,6 +14,10 @@
 - [코드 컨벤션](RULE.-Code)
 - [깃 규칙](RULE.-Git)
 
+## 기획
+
+- [배민문구사 Figma](https://www.figma.com/file/MaID4DQs5auLz22DporlgL/%EB%B0%B0%EB%AF%BC-%EB%AC%B8%EB%B0%A9%EA%B5%AC?node-id=0%3A1)
+
 ## 프로젝트 문서
 
 ### Why?
@@ -23,10 +27,6 @@
 ### 기술 문서
 
 - [ER Diagram](DOCS.-ERD)
-
-### 기획 링크
-
-- [배민문구사 Figma](https://www.figma.com/file/MaID4DQs5auLz22DporlgL/%EB%B0%B0%EB%AF%BC-%EB%AC%B8%EB%B0%A9%EA%B5%AC?node-id=0%3A1)
 
 ## 스크럼 & 회고
 
