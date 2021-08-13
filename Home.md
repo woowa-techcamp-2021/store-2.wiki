@@ -1,3 +1,9 @@
+<br /><br />
+<p align="center"><img src="https://user-images.githubusercontent.com/22045163/129304411-bd53a614-c149-4405-a330-d8e9e84c2136.jpg" alt="logo" width="50%" /></p>
+<h4 align="center">배민문구사. by 그림의 남자들</h4>
+<p align="center">3주 간 열심히 달릴 우리들의 마지막 프로젝트!!!</p>
+<br />
+
 ## TEAM. 그림의 남자들
 
 |        | 역할        | 잘해요 😙                                      | 부족해요 🥲             | 잡담                |
