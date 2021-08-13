@@ -24,6 +24,10 @@
 
 - [ER Diagram](DOCS.-ERD)
 
+### 기획 링크
+
+- [배민문구사 Figma](https://www.figma.com/file/MaID4DQs5auLz22DporlgL/%EB%B0%B0%EB%AF%BC-%EB%AC%B8%EB%B0%A9%EA%B5%AC?node-id=0%3A1)
+
 ## 스크럼 & 회고
 
 ### week 1
