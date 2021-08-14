@@ -31,10 +31,12 @@
 ### Why?
 
 - [우리의 애자일 프로세스는](WHY.-Agile)
+- [우리가 선택한 기술과 그 이유](WHY.-Tech)
 
 ### 기술 문서
 
 - [ER Diagram](DOCS.-ERD)
+- [테스트 코드 참고서](DOCS.-Test)
 
 ## 스크럼 & 회고
 
