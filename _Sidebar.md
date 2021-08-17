@@ -16,6 +16,7 @@
 ### 🧩 기술 문서
 
 - [ER 다이어그램](DOCS.-ERD)
+- [우아한 컴포넌트](DOCS.-Woowahan-Components)
 
 ### 🍺 데모
 
