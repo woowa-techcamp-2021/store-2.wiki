@@ -133,7 +133,7 @@ styleSheet.insertTule('div { font-size: 10px }', styleSheet.cssRules.length);
 
 테마는 `Context API`를 사용했습니다. 그래서 `ThemeProvider`를 `woowahan-componets`를 사용하는 최상단에 먼저 넣어줘야 합니다.
 
-그리고 `useTheme`이라는 내부의 간단한 훅을 통해서 `Tagged Template`으로 받아온 함수에 넣어주는 방법으로 실행됩니다. `useTheme`은 개발자가 직젒 사용할 일은 없습니다.
+그리고 `useTheme`이라는 내부의 간단한 훅을 통해서 `Tagged Template`으로 받아온 함수에 넣어주는 방법으로 실행됩니다. `useTheme`은 개발자가 직접 사용할 일은 없습니다.
 
 ## 정리
 
