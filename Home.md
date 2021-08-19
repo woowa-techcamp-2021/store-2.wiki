@@ -36,7 +36,7 @@
 ### 기술 문서
 
 - [ER Diagram](DOCS.-ERD)
-- [테스트 코드 참고서](DOCS.-Test)
+- [API Document](https://documenter.getpostman.com/view/4827398/TzzBpvqB)
 
 ## 스크럼 & 회고
 
