@@ -6,9 +6,11 @@
 - mysql의 데이터 처리 능력은 그정도로 나쁘지 않다.
 - 서브쿼리문을 한번 더 써주는 이유는 mysql이 지원하지 않기 때문이다.(오라클은 가능하다.)
 
+```
 crontab-e
 5 * * * * /home/ubuntu/deploy.sh
 chmod +x file_name
+```
 
 ```
 sudo mysql
