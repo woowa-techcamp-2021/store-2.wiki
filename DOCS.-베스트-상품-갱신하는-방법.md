@@ -7,17 +7,20 @@
 - 서브쿼리문을 한번 더 써주는 이유는 mysql이 지원하지 않기 때문이다.(오라클은 가능하다.)
 - 크론탭에 로그를 작성하는 것도 가능하지만 필요하다고 생각되지 않아서 작성하지 않았다.
 
+- deploy.sh에 명령어 작성
 ```
-crontab-e
-5 * * * * /home/ubuntu/deploy.sh
-chmod +x file_name
-```
-
-```
+vi deploy.sh
 sudo mysql
 use testdb;
 UPDATE Items SET is_best = CASE 
   WHEN id IN (SELECT id FROM (SELECT id FROM items ORDER BY sale_count desc limit 30)a) THEN 1 
   ELSE 0
   END;
+```
+
+crontab에 5문마다 실행하는 명령어 작성
+```
+crontab-e
+5 * * * * /home/ubuntu/deploy.sh
+chmod +x deploy.sh
 ```
