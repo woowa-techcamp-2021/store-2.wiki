@@ -10,12 +10,13 @@
 - deploy.sh에 명령어 작성
 ```
 vi deploy.sh
-sudo mysql
-use testdb;
-UPDATE Items SET is_best = CASE 
-  WHEN id IN (SELECT id FROM (SELECT id FROM Items ORDER BY sale_count desc limit 30)a) THEN 1 
+sudo mysql;
+USE testdb;
+UPDATE Items SET isBest = CASE 
+  WHEN id IN (SELECT id FROM (SELECT id FROM items ORDER BY saleCount desc limit 30)a) THEN 1 
   ELSE 0
   END;
+exit;
 ```
 
 crontab에 5문마다 실행하는 명령어 작성
