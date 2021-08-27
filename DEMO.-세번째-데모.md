@@ -1,4 +1,4 @@
-> 데모 영상 : [20210828 배민문구사 - 그림의 남자들](https://youtu.be/n7_zIS98cL8)
+> 데모 영상 : [20210827 배민문구사 - 그림의 남자들](https://youtu.be/n7_zIS98cL8)
 
 ![데모최종발표 001](https://user-images.githubusercontent.com/22045163/131167564-281f5d5e-9928-4650-8e1b-0c0437d503cb.jpeg)
 ![데모최종발표 002](https://user-images.githubusercontent.com/22045163/131167585-d4449800-8890-4270-bf76-ff0d0eba886a.jpeg)
