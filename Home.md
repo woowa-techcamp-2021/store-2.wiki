@@ -37,6 +37,9 @@
 
 - [ER Diagram](DOCS.-ERD)
 - [API Document](https://documenter.getpostman.com/view/4827398/TzzBpvqB)
+- [Woowahan Components](DOCS.-Woowahan-Components)
+- [베스트 상품 갱신하는 방법](DOCS.-베스트-상품-갱신하는-방법)
+- [맞춤 상품 추천](DOCS.-맞춤-상품-추천)
 
 ## 스크럼 & 회고
 
