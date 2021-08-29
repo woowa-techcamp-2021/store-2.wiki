@@ -142,3 +142,7 @@ styleSheet.insertTule('div { font-size: 10px }', styleSheet.cssRules.length);
 3. 똑같은 클래스와 태그를 가진 리액트 컴포넌트를 반환한다.
 4. `createGlobalStyle`은 하나의 엘리먼트가 아니라 그냥 스타일시트에만 스타일을 적용한다.
 5. `Theme`은 `Context API`를 사용해줘서 `props.theme`으로 사용할 수 있다.
+
+## 아쉬운점
+
+컴포넌트가 만들어지고 반환할때 타입이 `React.ReactElement`로 반환하지만, React의 기본적인 props(onClick, key 등..)가 자동완성이 되지 않습니다.(Typescript임에도..!) Typescript를 사용할때 제네릭으로 넘겨주게 만들어야 싶다가도 실제 React에서는 그렇지 않은데 왜 나오지 않을까? 라는 의문이 들었습니다. 하지만 이 고민만 계속하면 프로젝트가 진행이 되지 않기 때문에 왜 그렇게 되는지는 잘 모르겠습니다. JSX로 props를 넘겨준것이나 React.createElement로 만든것이나 같은데도 아직은 잘 모르겠습니다..
