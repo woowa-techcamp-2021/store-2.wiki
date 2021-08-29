@@ -1,6 +1,6 @@
 # Woowahan Components
 
-`styled-components`의 카피
+`styled-components`의 카피 버전입니다. 1주차때 부터 마지막 프로젝트에서 직접 만들어서 해야겠다 생각하고 조금씩 만들어 오고 있다가 이번 프로젝트에 와서야 완성이 된 녀석입니다.
 
 ## `woowahan`
 
