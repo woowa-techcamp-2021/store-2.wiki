@@ -1,4 +1,4 @@
-#### 21.08.31 final erd
+#### 21.08.30 final erd
 
 ![ERD](https://user-images.githubusercontent.com/22045163/131382914-0081b00f-cd49-48ab-aee6-fef728ebdf87.png)
 
