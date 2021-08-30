@@ -13,7 +13,7 @@ vi deploy.sh
 sudo mysql;
 USE testdb;
 UPDATE Items SET isBest = CASE 
-  WHEN id IN (SELECT id FROM (SELECT id FROM items ORDER BY saleCount desc limit 30)a) THEN 1 
+  WHEN id IN (SELECT id FROM (SELECT id FROM Items ORDER BY saleCount desc limit 30)a) THEN 1 
   ELSE 0
   END;
 exit;
