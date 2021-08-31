@@ -149,6 +149,8 @@ const AuthForm: FC<AuthFormProps> = ({
 export default AuthForm;
 ```
 
+### 그렇다.
+
 <h6 align="center">
 <img src="https://user-images.githubusercontent.com/22045163/131428657-841f0ba4-be74-4bfc-9867-86aa4b30f5ae.jpeg" alt="good" />
 </h6>
