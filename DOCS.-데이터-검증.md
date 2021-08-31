@@ -14,7 +14,7 @@ mvc 패턴이 정석이 아닌것처럼 정답은 없다.
 
 validation 폴더를 나누고 joi를 사용해 검증하자!!
 
-미들웨어로 넘기면 더욱 깔끔해인다!!
+미들웨어로 넘기면 더욱 깔끔해보인다!!
 
 ```
 router.post('/', validateToken, addAddressValidation, addAddress);
@@ -23,7 +23,7 @@ router.post('/', validateToken, addAddressValidation, addAddress);
 
 ## 회고
 * 박기덕 : 
-* 서그림 :
+* 서그림 : validation 폴더 나눠서 검증한거 엄청 좋았던 것 같다 !!
 * 손원우 :
 * 윤민상 : 폴더도 나누고 미들웨어를 사용하면 좋을 것 같다.
 
