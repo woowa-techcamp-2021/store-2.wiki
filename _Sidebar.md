@@ -22,7 +22,7 @@
 - [맞춤 상품 추천](DOCS.-맞춤-상품-추천)
 - [데이터 검증 어떻게하지??](DOCS.-데이터-검증)
 - [ESLint. 아군인가 적군인가](DOCS.-ESLint)
-- [격돌! 쿼리 vs 로컬 스토리지](DOCS.-쿼리-vs-로컬-스토리지)
+- [격돌! 쿼리 vs 세션 스토리지](DOCS.-쿼리-vs-세션-스토리지)
 - [API 요청 어디서 할것인가?](DOCS.API요청)
 - [GET? POST?](DOCS.GET-POST)
 - [OAuth의 흐름](DOCS.OAuth)
