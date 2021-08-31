@@ -27,6 +27,7 @@
 - [GET? POST?](DOCS.GET-POST)
 - [OAuth의 흐름](DOCS.OAuth)
 - [유틸함수. 넌 누구냐](DOCS.유틸함수)
+- [Container와 Component의 분리](DOCS.-React-Component)
 
 ### 🍺 데모
 
