@@ -22,7 +22,7 @@ router.post('/', validateToken, addAddressValidation, addAddress);
 
 
 ## 회고
-* 박기덕 : 
+* 박기덕 : 처음엔 controller에서 하면 될 것 같았는데 새로운 라이브러리를 적용해보면서 오히려 좋아 상태가 되었던 것 같다.
 * 서그림 : validation 폴더 나눠서 검증한거 엄청 좋았던 것 같다 !!
 * 손원우 : 엔조이 더 조이! 좋은 선택이었던 것 같아요.
 * 윤민상 : 폴더도 나누고 미들웨어를 사용하면 좋을 것 같다.
